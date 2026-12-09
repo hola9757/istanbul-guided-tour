@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="View your saved Istanbul attractions and remove places from your personal shortlist."
+    />
+    <meta name="theme-color" content="#005a70" />
+    <title>My Places | Istanbul Guided Tour</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/script.js" defer></script>
+  </head>
+  <body data-page="favourites">
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a
+          class="brand"
+          href="index.html"
+          aria-label="Istanbul Guided Tour home"
+          >Istanbul <span>Guided Tour</span></a
+        >
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-controls="main-nav"
+          aria-expanded="false"
+          hidden
+        >
+          Menu <span aria-hidden="true">☰</span>
+        </button>
+        <nav id="main-nav" aria-label="Main navigation">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="attractions.html">Attractions</a></li>
+            <li>
+              <a href="favourites.html" aria-current="page"
+                >My Places
+                <span class="saved-count" aria-hidden="true">0</span></a
+              >
+            </li>
+            <li><a href="about.html">About Istanbul</a></li>
+            <li><a href="visitor-info.html">Visitor Information</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      <section class="page-intro">
+        <p class="eyebrow">Your personal shortlist</p>
+        <h1>Your next stops.</h1>
+        <p class="intro-text">
+          Keep the places you want to visit together, ready for your time in
+          Istanbul.
+        </p>
+      </section>
+      <section
+        class="section-wrap favourites-section"
+        aria-labelledby="saved-heading"
+      >
+        <div class="saved-summary">
+          <h2 id="saved-heading">
+            <span id="favourites-total">0</span> saved places
+          </h2>
+          <p>Saved in this browser on this device.</p>
+        </div>
+        <p id="storage-notice" class="notice" hidden></p>
+        <noscript
+          ><p class="notice">
+            Enable JavaScript to view and manage saved places.
+          </p></noscript
+        >
+        <div id="favourites-empty" class="empty-state" hidden>
+          <h2>Your next adventure starts here.</h2>
+          <p>Save an attraction and it will appear in your personal list.</p>
+          <a class="button" href="attractions.html">Find a place to visit ↗</a>
+        </div>
+        <div id="favourites-list" class="saved-list"></div>
+        <template id="saved-place-template"
+          ><article class="saved-card">
+            <img
+              class="saved-image"
+              src="media/images/hagia-sophia.jpg"
+              alt=""
+              width="400"
+              height="280"
+            />
+            <div class="saved-copy">
+              <p class="card-meta"></p>
+              <h3></h3>
+              <p class="saved-description"></p>
+              <button class="text-link" type="button" data-details="">
+                View details ↗
+              </button>
+            </div>
+            <button class="remove-button" type="button" data-remove="">
+              Remove
+            </button>
+          </article></template
+        >
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <a class="footer-brand" href="index.html">Istanbul Guided Tour</a>
+        <p>Find a place. Make a memory.</p>
+        <a href="about.html#credits">Photo credits &amp; sources</a>
+      </div>
+    </footer>
+    <p id="site-status" class="sr-only" role="status" aria-live="polite"></p>
+    <dialog id="place-dialog" aria-labelledby="dialog-title">
+      <div class="dialog-inner">
+        <button
+          class="dialog-close"
+          type="button"
+          aria-label="Close attraction details"
+        >
+          Close <span aria-hidden="true">×</span></button
+        ><img id="dialog-image" src="media/images/hagia-sophia.jpg" alt="" />
+        <div class="dialog-copy">
+          <p id="dialog-meta" class="eyebrow"></p>
+          <h2 id="dialog-title"></h2>
+          <p id="dialog-description"></p>
+          <h3>Before you go</h3>
+          <p id="dialog-tip"></p>
+          <a
+            id="dialog-source"
+            class="text-link"
+            href="https://goturkiye.com/istanbul"
+            >Visitor information from Go Türkiye ↗</a
+          >
+        </div>
+      </div>
+    </dialog>
+  </body>
+</html>

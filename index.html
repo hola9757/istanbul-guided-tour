@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Discover Istanbul’s landmarks, markets and green spaces. Search attractions and save your favourite places."
+    />
+    <meta name="theme-color" content="#005a70" />
+    <title>Home | Istanbul Guided Tour</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/script.js" defer></script>
+  </head>
+  <body data-page="index">
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a
+          class="brand"
+          href="index.html"
+          aria-label="Istanbul Guided Tour home"
+          >Istanbul <span>Guided Tour</span></a
+        >
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-controls="main-nav"
+          aria-expanded="false"
+          hidden
+        >
+          Menu <span aria-hidden="true">☰</span>
+        </button>
+        <nav id="main-nav" aria-label="Main navigation">
+          <ul>
+            <li><a href="index.html" aria-current="page">Home</a></li>
+            <li><a href="attractions.html">Attractions</a></li>
+            <li>
+              <a href="favourites.html"
+                >My Places
+                <span class="saved-count" aria-hidden="true">0</span></a
+              >
+            </li>
+            <li><a href="about.html">About Istanbul</a></li>
+            <li><a href="visitor-info.html">Visitor Information</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      <section class="home-hero" aria-labelledby="hero-title">
+        <img
+          class="hero-photo"
+          src="media/images/istanbul-hero.jpg"
+          alt="Istanbul waterfront and illuminated Bosphorus bridge at night"
+          width="1800"
+          height="936"
+          fetchpriority="high"
+        />
+        <div class="hero-shade"></div>
+        <div class="hero-copy">
+          <p class="eyebrow">Your city. Your discoveries.</p>
+          <h1 id="hero-title">Find your<br /><span>Istanbul.</span></h1>
+          <p>
+            Historic streets. Waterfront evenings.<br />A city you’ll want to
+            keep exploring.
+          </p>
+          <a class="button" href="attractions.html"
+            >Explore attractions <span aria-hidden="true">↗</span></a
+          >
+        </div>
+        <p class="hero-caption">The Bosphorus, after dark</p>
+      </section>
+      <section class="section-wrap" aria-labelledby="featured-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Start exploring</p>
+            <h2 id="featured-title">Places to fall for.</h2>
+          </div>
+          <a class="text-link" href="attractions.html">See all attractions ↗</a>
+        </div>
+        <div class="card-grid">
+          <article
+            class="place-card"
+            data-place="hagia-sophia"
+            data-category="Landmark"
+            data-search="Hagia Sophia Landmark Sultanahmet A monumental dome, centuries of history and one of Istanbul’s defining landmarks."
+          >
+            <a
+              class="card-photo"
+              href="attractions.html?place=hagia-sophia"
+              aria-label="View Hagia Sophia details"
+              ><img
+                src="media/images/hagia-sophia.jpg"
+                alt="Hagia Sophia and its minarets beneath a blue sky"
+                width="600"
+                height="400"
+                loading="lazy"
+            /></a>
+            <div class="card-content">
+              <p class="card-meta">
+                Landmark <span aria-hidden="true">·</span> Sultanahmet
+              </p>
+              <h3>Hagia Sophia</h3>
+              <p>
+                A monumental dome, centuries of history and one of Istanbul’s
+                defining landmarks.
+              </p>
+              <div class="card-actions">
+                <button
+                  class="button button-small"
+                  type="button"
+                  data-details="hagia-sophia"
+                >
+                  View details <span aria-hidden="true">↗</span></button
+                ><button
+                  class="save-button"
+                  type="button"
+                  data-save="hagia-sophia"
+                  aria-pressed="false"
+                  aria-label="Save Hagia Sophia to favourites"
+                >
+                  Save <span aria-hidden="true">♡</span>
+                </button>
+              </div>
+            </div>
+          </article>
+          <article
+            class="place-card"
+            data-place="grand-bazaar"
+            data-category="Shopping"
+            data-search="Grand Bazaar Shopping Beyazıt Wander covered lanes filled with ceramics, textiles, lamps and everyday market life."
+          >
+            <a
+              class="card-photo"
+              href="attractions.html?place=grand-bazaar"
+              aria-label="View Grand Bazaar details"
+              ><img
+                src="media/images/grand-bazaar.jpg"
+                alt="Shoppers beneath the decorated arches of Istanbul’s Grand Bazaar"
+                width="600"
+                height="400"
+                loading="lazy"
+            /></a>
+            <div class="card-content">
+              <p class="card-meta">
+                Shopping <span aria-hidden="true">·</span> Beyazıt
+              </p>
+              <h3>Grand Bazaar</h3>
+              <p>
+                Wander covered lanes filled with ceramics, textiles, lamps and
+                everyday market life.
+              </p>
+              <div class="card-actions">
+                <button
+                  class="button button-small"
+                  type="button"
+                  data-details="grand-bazaar"
+                >
+                  View details <span aria-hidden="true">↗</span></button
+                ><button
+                  class="save-button"
+                  type="button"
+                  data-save="grand-bazaar"
+                  aria-pressed="false"
+                  aria-label="Save Grand Bazaar to favourites"
+                >
+                  Save <span aria-hidden="true">♡</span>
+                </button>
+              </div>
+            </div>
+          </article>
+          <article
+            class="place-card"
+            data-place="galata-tower"
+            data-category="Landmark"
+            data-search="Galata Tower Landmark Galata Discover a landmark tower and the lively streets around the Galata neighbourhood."
+          >
+            <a
+              class="card-photo"
+              href="attractions.html?place=galata-tower"
+              aria-label="View Galata Tower details"
+              ><img
+                src="media/images/galata-tower.jpg"
+                alt="Galata Tower rising above Istanbul’s surrounding buildings"
+                width="600"
+                height="400"
+                loading="lazy"
+            /></a>
+            <div class="card-content">
+              <p class="card-meta">
+                Landmark <span aria-hidden="true">·</span> Galata
+              </p>
+              <h3>Galata Tower</h3>
+              <p>
+                Discover a landmark tower and the lively streets around the
+                Galata neighbourhood.
+              </p>
+              <div class="card-actions">
+                <button
+                  class="button button-small"
+                  type="button"
+                  data-details="galata-tower"
+                >
+                  View details <span aria-hidden="true">↗</span></button
+                ><button
+                  class="save-button"
+                  type="button"
+                  data-save="galata-tower"
+                  aria-pressed="false"
+                  aria-label="Save Galata Tower to favourites"
+                >
+                  Save <span aria-hidden="true">♡</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="planning-strip section-wrap">
+        <div>
+          <p class="eyebrow">A little planning goes a long way</p>
+          <h2>Make the city your own.</h2>
+          <p>
+            Save the places that catch your eye, then find everything together
+            in My Places.
+          </p>
+        </div>
+        <a class="button button-ocean" href="visitor-info.html"
+          >Plan your visit ↗</a
+        >
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <a class="footer-brand" href="index.html">Istanbul Guided Tour</a>
+        <p>Find a place. Make a memory.</p>
+        <a href="about.html#credits">Photo credits &amp; sources</a>
+      </div>
+    </footer>
+    <p id="site-status" class="sr-only" role="status" aria-live="polite"></p>
+    <dialog id="place-dialog" aria-labelledby="dialog-title">
+      <div class="dialog-inner">
+        <button
+          class="dialog-close"
+          type="button"
+          aria-label="Close attraction details"
+        >
+          Close <span aria-hidden="true">×</span></button
+        ><img id="dialog-image" src="media/images/hagia-sophia.jpg" alt="" />
+        <div class="dialog-copy">
+          <p id="dialog-meta" class="eyebrow"></p>
+          <h2 id="dialog-title"></h2>
+          <p id="dialog-description"></p>
+          <h3>Before you go</h3>
+          <p id="dialog-tip"></p>
+          <a
+            id="dialog-source"
+            class="text-link"
+            href="https://goturkiye.com/istanbul"
+            >Visitor information from Go Türkiye ↗</a
+          >
+        </div>
+      </div>
+    </dialog>
+  </body>
+</html>
