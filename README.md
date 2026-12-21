@@ -68,6 +68,24 @@ The six added attraction photographs are from Pexels. Their source-page links, w
 
 Attraction summaries were written for this guide using the Go Türkiye pages linked from each attraction detail. Visitor information avoids fixed prices and schedules so visitors can check current venue arrangements. Information sources were consulted on 7 December 2026.
 
+## Limitations
+
+- The contact form validates entries but does not send messages.
+- Favourites are stored in the visitor’s browser and do not sync
+  between devices.
+- Visitor information links to official sources for current details.
+- Lighthouse results cover automated checks. Further manual
+  accessibility testing would be useful.
+
+  ## Testing
+
+I Checked the following 
+| Search | Searching Galata displays the matching attraction |
+| Filters | Search and category work together |
+| Favourites | Places can be saved, removed and retained after refresh |
+| Contact | Invalid entries show errors; valid entries show confirmation |
+| Responsive layout | Content adjusts to mobile and desktop widths |
+
 ## Upload to GitHub
  https://github.com/hola9757/istanbul-guided-tour
 
